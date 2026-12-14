@@ -127,7 +127,7 @@ The dataset contains 541,909 rows from an online gift shop. The analysis uses th
 
 - The rules are almost four times better than suggesting popular products.
 - The strongest rules link products from the same set, which makes them good candidates for bundles.
-- About 11% of test invoices receive no recommendation, because none of their items match a rule.
+- About 12% of test invoices receive no recommendation, because none of their items match a rule.
 
 ---
 
